@@ -1,0 +1,35 @@
+{
+  "generated_utc": "2026-11-30T18:36:58.081410+00:00",
+  "source_results_csv": "results.csv",
+  "source_results_sha256": "00cfebd07ae7fa6d9d0042678063810e7c5e4056ec46befee78f37d2673c7aee",
+  "source_trial_results_csv": "trial_results.csv",
+  "source_trial_results_sha256": "ff687b6674b878f865f2530c48336d12a6e757bf178342f7a0b1e34abb3ee8f2",
+  "dpi": 300,
+  "figures": [
+    {
+      "file": "runtime_vs_problem_size.png",
+      "bytes": 152168,
+      "sha256": "a94762e936854c06821881c7441f329ca52f416a4e890fc66f7537c6f0e124d5"
+    },
+    {
+      "file": "mixed_precision_speedup.png",
+      "bytes": 112521,
+      "sha256": "3b05f9a910ef9602efe5a0c0a2d3e14695799102c512095ffdd62a7d6943f972"
+    },
+    {
+      "file": "factor_storage_comparison.png",
+      "bytes": 81413,
+      "sha256": "dc00761fc76d61316a6992222218acdccec0c070f44893d7bff2fd972dcb1443"
+    },
+    {
+      "file": "forward_backward_errors.png",
+      "bytes": 188887,
+      "sha256": "686c2c38c963015b532325bd75a50bdcb90427b5e4acf6059d99d85473571727"
+    },
+    {
+      "file": "refinement_convergence.png",
+      "bytes": 296964,
+      "sha256": "906f2d1905fc4bd56947480e81691c27d5431079043f116b125be6bf86475960"
+    }
+  ]
+}

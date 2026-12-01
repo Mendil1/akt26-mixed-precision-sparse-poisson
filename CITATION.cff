@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+title: "Accuracy, Storage, and Performance Trade-offs in Mixed-Precision Sparse Solvers: A Reproducible 2D Poisson Study"
+type: software
+authors:
+  - family-names: "MENDIL"
+    given-names: "Mohamed Ali"
+    affiliation: "Institut Supérieur d'Informatique et de Mathématiques de Monastir (ISIMM), University of Monastir, Tunisia"
+date-released: 2026-12-01
+url: "https://github.com/Mendil1/akt26-mixed-precision-sparse-poisson"
+repository-code: "https://github.com/Mendil1/akt26-mixed-precision-sparse-poisson"
