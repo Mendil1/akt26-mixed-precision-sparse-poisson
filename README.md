@@ -204,7 +204,4 @@ source release. The v2 CSV, JSON, source, tests, and figures remain included.
    2017.
    [https://doi.org/10.1137/17M1122918](https://doi.org/10.1137/17M1122918)
 
-## License
 
-No license is included. Select and add a license only after the project owner
-has made that decision.
